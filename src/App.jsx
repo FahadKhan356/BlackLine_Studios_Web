@@ -12,8 +12,8 @@ function StudioShell() {
 
       {/* GLOBAL OPERATIONAL TOAST NOTIFICATION */}
       {toast && (
-        <div className="fixed top-24 right-6 z-[60] bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-xl shadow-2xl flex items-center gap-space-sm border border-primary/40 animate-bounce">
-          <span className="material-symbols-outlined text-inverse-primary text-[20px]">
+        <div className="fixed top-20 right-6 z-[60] bg-on-secondary-fixed text-inverse-on-surface px-4 py-2.5 rounded-xl shadow-xl flex items-center gap-2.5 border border-primary/40">
+          <span className="material-symbols-outlined text-inverse-primary text-[19px]">
             check_circle
           </span>
           <span className="font-body-sm text-body-sm font-medium">
