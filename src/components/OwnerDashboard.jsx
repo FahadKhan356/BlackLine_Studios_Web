@@ -298,7 +298,7 @@ export default function OwnerDashboard() {
           <div className="flex items-center gap-3 px-1">
             <img
               alt="BlackLine Studios Logo"
-              className="h-8 w-auto object-contain"
+              className="h-10 w-10 rounded-lg object-cover shadow-sm ring-1 ring-outline-variant/40 bg-black"
               src={ASSETS.logo}
             />
             <div className="flex flex-col">

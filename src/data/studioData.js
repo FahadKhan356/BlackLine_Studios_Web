@@ -1,5 +1,6 @@
 export const ASSETS = {
-  logo: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD1ZiIbOv7iAphYkcC5sGEn7wpEssjidzEWDMMulNmylf0QblLw_hUxfcLASEk6wFY2VUk6KKKp-7DRBB3Vkjeo8kbOX-9z_cN7slVuaoHr-zbRKbfEJnx8yvmLtYnJ111qmQ6H1ikFy4ALoManGu6nqUvMTG-zdZdb2dEyZYOrKCSPOg1WMYS0UXvD46U7lZEXL_bIV0rRUfSoBx1vRwLTkjQ99wGliMBns9wna2c',
+  logo: '/blackline-logo.png',
+  instagramUrl: 'https://www.instagram.com/blacklinestudios.sa/',
   adminAvatar:
     'https://lh3.googleusercontent.com/aida-public/AB6AXuAMb-daoIIPCIHsVLI26yE9rn_gQFtro8sDlvzjeV4-ABnvtwDZChxPhjsQVPn7gYkE6arrpXGD9URbY-c4XXIAqInFB3-M5xxfFBX8TYb3PikNLtK2UpcZ0ImwEqRbPBAZHfARN_f3q-QxHzo2x2XyK-QO2SXLsI-99xMCChuTyLwehXiAde74kOCvl6-CCS0EBL2g5xDrN6P0VCWf16x-HrbppScxTFPDqq9sFl8',
   heroImage:

@@ -158,7 +158,7 @@ export default function PublicWebsite() {
           >
             <img
               alt="BlackLine Studios Logo"
-              className="h-8 w-auto object-contain"
+              className="h-11 w-11 rounded-lg object-cover shadow-sm ring-1 ring-outline-variant/40 bg-black"
               src={ASSETS.logo}
             />
             <div className="flex flex-col">
@@ -1489,7 +1489,7 @@ export default function PublicWebsite() {
               <div className="flex items-center gap-space-md mb-space-xs">
                 <img
                   alt="BlackLine Studios Logo"
-                  className="h-6 w-auto object-contain"
+                  className="h-10 w-10 rounded-lg object-cover shadow-sm ring-1 ring-outline-variant/40 bg-black"
                   src={ASSETS.logo}
                 />
                 <span className="font-headline-sm text-headline-sm uppercase tracking-tight text-on-surface font-bold">
@@ -1516,6 +1516,19 @@ export default function PublicWebsite() {
                   +1 210-438-5973
                 </span>
               </div>
+              <a
+                href={ASSETS.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors w-fit"
+              >
+                <span className="material-symbols-outlined text-[18px] text-primary">
+                  photo_camera
+                </span>
+                <span className="font-label-md text-label-md font-semibold">
+                  @blacklinestudios.sa
+                </span>
+              </a>
             </div>
 
             <div className="flex flex-col gap-space-sm">
